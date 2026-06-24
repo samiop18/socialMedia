@@ -1,7 +1,8 @@
 const ImageKit = require('@imagekit/nodejs');
+require('dotenv').config()
 
 const imagekit = new ImageKit({
-    privateKey: "private_bwyrz+tzWFXA2LBtk1gKh4TU4AI=",
+    privateKey: process.env.IMAGE_KIT_PRIVATE_KEY,
 })
 
 async function uploadFile(buffer){
